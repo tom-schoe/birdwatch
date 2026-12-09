@@ -13,3 +13,7 @@ static const char* WIFI_PASSWORD = "YOUR_PW";
 
 // Lokaler Hostname für mDNS: http://birdwatch.local
 static const char* DEVICE_HOSTNAME = "birdwatch";
+
+## License
+
+This project is licensed under the MIT License. See [LICENSE](LICENSE) for details.
